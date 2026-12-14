@@ -1,4 +1,3 @@
-https://docs.google.com/document/u/0/d/e/2PACX-1vTiVOqhTKBS_eRfU6m5YUXPz_aquWGVzwdpIM25FlhFFY22FM-0Nf-r5TxJP8S4tzohX588qKssHvUS/pub?pli=1
 
 <div align="center">
 
