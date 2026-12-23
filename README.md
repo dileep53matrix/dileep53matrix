@@ -1,4 +1,3 @@
-https://drive.google.com/file/d/1OsED6chhKnN7xugAhFi38efBBFQI1fwS/view?usp=drivesdk
 
 <div align="center">
 
@@ -31,7 +30,7 @@ I build practical AI tools, explore language technology, and turn research into 
 - **International projects:** Lead developer on an AI-assisted maritime navigation platform supporting a trans-Pacific scientific expedition.
 - **Building from the ground up:** Founded **Express Your Thoughts**, a knowledge-sharing platform with 100+ research, hackathon, and innovation opportunities.
 - **Always curious:** Interested in AI, NLP, retrieval-augmented generation, intelligent systems, and international research internships.
-- **Currently studying:** B.E. in Information Science Engineering at Akash Institute of Engineering and Technology; **8.15/10 first-year CGPA**.
+
 
 ## Research & recognition
 
